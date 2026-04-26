@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "253673598447",
+    "project_id": "glowfeed-744e9",
+    "storage_bucket": "glowfeed-744e9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:253673598447:android:f29704cfa80943c91c5a1a",
+        "android_client_info": {
+          "package_name": "com.example.api"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDMoxBNNi8xtTlE5gNB3FCfgqB149_yPYk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
